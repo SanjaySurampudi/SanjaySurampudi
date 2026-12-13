@@ -30,7 +30,7 @@
 <pre><code class="language-javascript">const sanjay = {
   name   : "Sanjay Siva Kumar",
   degree : "B.Tech ECE @ Aditya University",
-  batch  : "2024 - 2028  |  GPA: 8.62",
+  batch  : "2024 - 2028  |  GPA: 8.7",
   focus  : ["VLSI", "RTL-GDS", "FPGA", "IoT"],
   intern : "IoT Engineer @ Eduexpose (2026)",
   sport  : "Taekwondo - National Silver Medalist",
